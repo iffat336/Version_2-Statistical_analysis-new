@@ -1,6 +1,6 @@
 Version 2 Statistical Analysis App: Advanced PCA & CCA
 
-Live Demo: Click here to open the app
+Live Demo: https://version2-statisticalanalysis-new-htsyczlkqp8npcmnqrnvjn.streamlit.app/Advanced_PCA_CCA
 
 Overview
 
