@@ -18,6 +18,6 @@ This application provides a complete platform for:
 - PCA & CCA  
 - Report Generation  
 
-Built by **Iffat Nazir** & **Usama Bajwa**  
+Built by **Iffat Nazir**
 Version 2.0 Starter Template
 """)
